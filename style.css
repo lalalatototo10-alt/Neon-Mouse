@@ -1,0 +1,76 @@
+body{
+
+  margin:0;
+
+  width:100vw;
+  height:100vh;
+
+  overflow:hidden;
+
+  background:black;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.box{
+
+  width:150px;
+  height:150px;
+
+  background:cyan;
+
+  position:absolute;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:30px;
+  font-weight:bold;
+
+  border-radius:20px;
+
+  color:black;
+
+  box-shadow:
+  0 0 20px cyan,
+  0 0 40px cyan;
+
+  transition:0.1s;
+}
+
+.title{
+
+  position:absolute;
+
+  top:50px;
+
+  color:white;
+
+  letter-spacing:5px;
+
+  font-size:40px;
+}
+
+@keyframes pulse{
+
+  0%{
+    scale:1;
+  }
+
+  50%{
+    scale:1.2;
+  }
+
+  100%{
+    scale:1;
+  }
+
+}
+
+.box{
+
+  animation:pulse 1s infinite;
+}
